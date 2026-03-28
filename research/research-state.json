@@ -1,0 +1,138 @@
+{
+  "validated_pain_points": [
+    {
+      "name": "Client Payment Chasing",
+      "description": "Freelancers spend hours chasing overdue invoices. 47% of freelancers report at least one late or missing payment in their first six months."
+    },
+    {
+      "name": "Scattered Business Documents",
+      "description": "Solopreneurs have contracts, invoices, receipts scattered across Google Drive, Desktop, email attachments."
+    },
+    {
+      "name": "Social Media Content Repurposing",
+      "description": "Creators and small businesses post on one platform and wish they could easily repurpose that content for other platforms without manual reformatting."
+    },
+    {
+      "name": "Meeting Notes to Action Items",
+      "description": "Freelancers and small teams have calls, take notes, then forget what they agreed to do."
+    },
+    {
+      "name": "Lead Capture Without a Website",
+      "description": "Freelancers and consultants want to collect leads but don't have (or want to maintain) a full website."
+    },
+    {
+      "name": "Expired Subscription Tracking",
+      "description": "Solopreneurs lose track of software subscriptions they're paying for but not using."
+    },
+    {
+      "name": "Content Calendar for Solopreneurs",
+      "description": "Small business owners know they should post consistently but don't have the structure."
+    },
+    {
+      "name": "Client Onboarding Automation",
+      "description": "Freelancers send the same welcome email, intake form, and instructions to every new client."
+    },
+    {
+      "name": "Website Maintenance for Non-Technical Users",
+      "description": "Small business owners with WordPress/Wix sites get notifications about updates, backups, security — and have no idea what to do."
+    },
+    {
+      "name": "Proposal Generation",
+      "description": "Freelancers spend hours creating proposals from scratch."
+    }
+  ],
+  "validated_channels": [
+    {
+      "name": "Reddit",
+      "score": 4,
+      "description": "Very large audience with active subreddits across tech, SaaS, indieHackers, and productized services."
+    },
+    {
+      "name": "Indie Hackers",
+      "score": 5,
+      "description": "Targeted community of indie makers; strong trust geography; high intent audience."
+    },
+    {
+      "name": "Product Hunt",
+      "score": 4,
+      "description": "High-quality audience interested in new products and startups."
+    },
+    {
+      "name": "Twitter/X",
+      "score": 3,
+      "description": "Large reach but requires authentic engagement; good for quick updates and community building."
+    },
+    {
+      "name": "LinkedIn",
+      "score": 4,
+      "description": "Professional audience; good for B2B and thought leadership."
+    },
+    {
+      "name": "Email Newsletters",
+      "score": 5,
+      "description": "High engagement from subscribers; great for nurturing leads and sharing value."
+    }
+  ],
+  "pain_point_metrics": {
+    "client_payment_chasing": {
+      "urgency": 9,
+      "validation_strength": 8,
+      "willingness_to_pay": 7
+    },
+    "scattered_documents": {
+      "urgency": 8,
+      "validation_strength": 9,
+      "willingness_to_pay": 8
+    },
+    "social_media_repurposing": {
+      "urgency": 7,
+      "validation_strength": 9,
+      "willingness_to_pay": 6
+    },
+    "meeting_notes_to_actions": {
+      "urgency": 8,
+      "validation_strength": 8,
+      "willingness_to_pay": 7
+    },
+    "lead_capture_without_website": {
+      "urgency": 7,
+      "validation_strength": 8,
+      "willingness_to_pay": 8
+    },
+    "expired_subscription_tracking": {
+      "urgency": 6,
+      "validation_strength": 9,
+      "willingness_to_pay": 7
+    },
+    "content_calendar_for_solo_preneurs": {
+      "urgency": 7,
+      "validation_strength": 8,
+      "willingness_to_pay": 7
+    },
+    "client_onboarding_automation": {
+      "urgency": 9,
+      "validation_strength": 9,
+      "willingness_to_pay": 8
+    },
+    "website_maintenance_for_non_tech": {
+      "urgency": 8,
+      "validation_strength": 9,
+      "willingness_to_pay": 7
+    },
+    "proposal_generation": {
+      "urgency": 9,
+      "validation_strength": 9,
+      "willingness_to_pay": 8
+    }
+  },
+  "kpi_dashboard": {
+    "pre_orders": 0,
+    "landing_page_conversions": 0,
+    "twitter_engagement": 0,
+    "landing_page_views": 0,
+    "pre_order_goal": 10,
+    "landing_page_goal": 5,
+    "twitter_engagement_goal": 50,
+    "landing_page_views_goal": 100
+  }
+}
